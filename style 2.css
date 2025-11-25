@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#img1{
+    border-radius: 50%;
+}
+.container{
+    background-color: rgba(127, 255, 212, 0.838);
+    border-radius: 20px;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.853);
+    margin-top: 20px;
+}
